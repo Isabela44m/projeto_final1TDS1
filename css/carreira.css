@@ -15,7 +15,7 @@ body {
 
 header {
     background-color: rgba(23, 25, 26, 0.7);
-    padding: 10px;
+    padding: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -40,11 +40,10 @@ a:hover {
 
 
 #opcoes {
-    padding: 10px;
     display: flex;
     color: rgb(255, 255, 255);
     display: flex;
-    gap: 30px;
+    gap: 10px;
     font-weight: bold;
     align-items: center;
 }
