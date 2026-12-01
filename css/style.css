@@ -4,13 +4,13 @@
     box-sizing: border-box;
 }
 body{
-    background-color:rgb(158, 46, 46);
+    background-image: url("/assets/img/fundo.png");
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
 }
 /*Cabeçalho*/
 header{
-    background-color: rgba(23, 25, 26, 0.7);
+    background-color: rgb(53, 6, 2);
     padding: 20px;
     display: flex;
     justify-content: space-between;
@@ -50,7 +50,8 @@ header p{
 #acessorapido{
     padding: 20px;
     text-align: center;
-    
+    font-size: 30px;
+
 }
 .letras_pequenas {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -70,7 +71,7 @@ header p{
     flex-wrap: wrap;
 }
 .card{
-    width: 10%;
+    width: 15%;
     background-color: rgb(236, 233, 233);
     border-radius: 20px;
     border:2px solid rgb(0, 0, 0);
@@ -99,23 +100,26 @@ a {
     text-decoration: none;
     color: rgb(255, 255, 255);
     font-weight: bold;
+    font-size: 20px;
 }
 
 a:hover {
-    color: rgb(0, 0, 0);
+    color: rgb(152, 146, 146);
 }
+
+
 
 
 
 /* ANIMAÇÃO DE PULSO */
-@keyframes pulse { 
-   0% { 
-background-color: #b90532; 
-  } 
-   100% { 
-background-color: rgb(236, 233, 233); 
-  } 
-} 
-.card { 
-  animation: pulse  3s ; 
+@keyframes pulse {
+   0% {
+background-color: #b90532;
+  }
+   100% {
+background-color: rgb(236, 233, 233);
+  }
+}
+.card {
+  animation: pulse  3s ;
 }
