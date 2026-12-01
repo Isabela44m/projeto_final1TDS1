@@ -11,7 +11,7 @@ body {
     color: #222;
 }
 
-/* CABEÇALHO */
+
 
 header {
     background-color: #291c1c;
@@ -27,7 +27,7 @@ header h1 {
     font-size: 24px;
 }
 
-/* MENU */
+
 
 nav a {
     color: white;
@@ -40,7 +40,7 @@ nav a:hover {
     color: #e9b5a9;
 }
 
-/* TÍTULO */
+
 
 .titulo {
     background-color: #ad3434;
@@ -59,7 +59,7 @@ nav a:hover {
     font-size: 15px;
 }
 
-/* NOTÍCIA */
+
 
 .noticia {
     background-color: #f5f5f0;
@@ -97,7 +97,7 @@ article p {
     text-align: justify;
 }
 
-/* FONTE */
+
 
 .fonte {
     background-color: #e8e5df;
@@ -111,7 +111,7 @@ article p {
     font-size: 13px;
 }
 
-/* BOTÃO VOLTAR */
+
 
 .voltar {
     display: block;
@@ -130,7 +130,7 @@ article p {
     background-color: #ccc;
 }
 
-/* RODAPÉ */
+
 
 footer {
     background-color: #f2f2ed;
@@ -141,22 +141,4 @@ footer {
     font-size: 13px;
 }
 
-/* CELULAR */
 
-@media (max-width: 600px) {
-
-    header {
-        flex-direction: column;
-        gap: 15px;
-        padding: 20px;
-    }
-
-    nav a {
-        margin: 5px;
-    }
-
-    .noticia {
-        width: 90%;
-    }
-
-}

@@ -101,7 +101,7 @@ a:hover {
 
 .disciplina {
     width: 40%;
-    background-color: rgb(236, 233, 233);
+    background-color: rgb(231, 220, 220);
     border-radius: 20px;
     border-style: solid;
     border-color: rgb(0, 0, 0);
@@ -129,7 +129,7 @@ a:hover {
 .disciplina a {
     color: rgb(19, 16, 16);
     font-weight: bold;
-    background-color: rgba(174, 167, 168, 0.5);
+    background-color: rgba(187, 182, 182, 0.511);
     padding: 10px;
     border-radius: 20px;
     border-style: solid;

@@ -2,61 +2,63 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
-    color: #222;
+    background-color: #C81020;
+    color: black;
 }
-
-/* Cabeçalho */
 
 header {
-    background-color: #202b3c;
-    color: white;
-    text-align: center;
-    padding: 40px;
+    background-color: rgba(23, 25, 26, 0.7);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-header h1 {
-    font-size: 32px;
-    margin-bottom: 10px;
-}
 
-/* Menu */
-
-nav {
-    background-color: #34465e;
-    padding: 18px;
-    text-align: center;
-}
-
-nav a {
-    color: white;
+a {
     text-decoration: none;
-    margin: 20px;
+    color: rgb(255, 255, 255);
+}
+
+
+a:hover {
+    color: rgb(0, 0, 0);
+}
+
+
+#logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
+
+
+#opcoes {
+    color: rgb(255, 255, 255);
+    display: flex;
+    gap: 10px;
     font-weight: bold;
 }
 
-nav a:hover {
-    color: #e9c46a;
-}
 
-/* Conteúdo */
 
 main {
     width: 85%;
-    margin: 40px auto;
+    margin: 30px auto;
 }
+
 
 .introducao {
     background-color: white;
-    padding: 40px;
+    padding: 35px;
     text-align: center;
     border-radius: 10px;
-    margin-bottom: 40px;
+    margin-bottom: 35px;
 }
 
 .introducao h2 {
@@ -64,35 +66,29 @@ main {
 }
 
 .introducao p {
-    line-height: 1.7;
+    line-height: 1.5;
 }
 
-/* Matérias */
+
 
 .materias h2 {
     text-align: center;
-    margin-bottom: 30px;
+    color: white;
+    margin-bottom: 25px;
 }
 
 .container {
     display: flex;
-    gap: 30px;
+    gap: 25px;
 }
 
 .portugues, .filosofia {
-    flex: 1;
-    padding: 45px 30px;
+    width: 50%;
+    background-color: white;
+    padding: 40px 25px;
     border-radius: 12px;
     text-align: center;
-    color: white;
-}
-
-.portugues {
-    background-color: #34465e;
-}
-
-.filosofia {
-    background-color: #725b83;
+    color: #B5121B;
 }
 
 .portugues h3, .filosofia h3 {
@@ -101,50 +97,35 @@ main {
 }
 
 .portugues p, .filosofia p {
+    color: black;
     line-height: 1.6;
-    margin-bottom: 30px;
+    margin-bottom: 25px;
 }
+
+
 
 .portugues a, .filosofia a {
     display: inline-block;
-    background-color: white;
-    color: #222;
+    background-color: #B5121B;
+    color: white;
     text-decoration: none;
-    padding: 12px 22px;
+    padding: 12px 20px;
     border-radius: 6px;
     font-weight: bold;
 }
 
-/* Efeito dos links */
-
 .portugues a:hover, .filosofia a:hover {
-    background-color: #e9c46a;
+    background-color: black;
 }
 
-/* Rodapé */
+
 
 footer {
-    background-color: #202b3c;
+    background-color: black;
     color: white;
     text-align: center;
-    padding: 22px;
-    margin-top: 50px;
+    padding: 20px;
+    margin-top: 40px;
 }
 
-/* Responsividade */
 
-@media (max-width: 700px) {
-
-    .container {
-        flex-direction: column;
-    }
-
-    main {
-        width: 92%;
-    }
-
-    nav a {
-        margin: 8px;
-    }
-
-}
