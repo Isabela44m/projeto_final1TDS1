@@ -14,7 +14,7 @@ body {
 
 header {
     background-color: rgba(23, 25, 26, 0.7);
-    padding: 10px;
+    padding: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -39,7 +39,7 @@ a:hover {
 #opcoes {
     color: rgb(255, 255, 255);
     display: flex;
-    gap: 30px;
+    gap: 10px;
     font-weight: bold;
 }
 
@@ -110,6 +110,7 @@ a:hover {
 .disciplina h3 {
     font-size: 25px;
     margin-top: 10px;
+    margin-bottom: 15px;
 }
 
 .disciplina p {

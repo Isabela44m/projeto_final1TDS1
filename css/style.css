@@ -94,3 +94,16 @@ footer {
     text-align: center;
     color: rgb(255, 255, 255);
 }
+
+/* ANIMAÇÃO DE PULSO */
+@keyframes pulse { 
+   0% { 
+background-color: #b90532; 
+  } 
+   100% { 
+background-color: rgb(236, 233, 233); 
+  } 
+} 
+.card { 
+  animation: pulse  3s ; 
+}
