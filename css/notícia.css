@@ -5,13 +5,14 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #C81020;
-    color: black;
+    background-image: url("../assets/img/fundo.png");
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(0, 0, 0);
+    background-size: cover;
 }
 
 header {
-    background-color: rgba(23, 25, 26, 0.7);
+    background-color: #3b1e1e;
     padding: 20px;
     display: flex;
     justify-content: space-between;

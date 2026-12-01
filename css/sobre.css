@@ -45,7 +45,7 @@ header {
 }
 
 #inicio {
-   
+   color: white;
     text-align: center;
     padding: 20px;
 }
@@ -63,6 +63,7 @@ header {
     text-align: center;
     padding: 30px;
      background-color: #b52424;
+     color: white;
 }
 
 #equipe h3 {
