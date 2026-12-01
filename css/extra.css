@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:rgb(158, 46, 46);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(0, 0, 0);
+}
+/*Cabeçalho*/
+header{
+    background-color: rgba(23, 25, 26, 0.7);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header p{
+    color:rgb(255, 255, 255);
+}
+
+#logo{
+    display: flex;
+    align-items: center;
+    gap:10px;
+    justify-content: space-between;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
+
+#guias{
+    align-items: center;
+    display: flex;
+    gap: 10px;
+}
+
+/*Introdução*/
+
+#introducao{
+    text-align: center;
+    background-color: rgba(192, 40, 40, 0.7);
+    padding: 50px;
+    text-align: center;
+}
+
+#introducao h1 {
+    font-size: 50px;
+}
+
+.letras_pequenas {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: x-small;
+    color: rgb(244, 241, 243);
+}
+
+
+/*Acesso*/
+#acesso{
+text-align: center;
+padding: 20px;
+
+}
+#acesso h2 {
+    font-size: 50px;
+}
+
+#acessovideos{
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card{
+    width:40%;
+    background-color: rgb(236, 233, 233);
+    border-radius: 20px;
+    border:2px solid rgb(0, 0, 0);
+    padding: 25px;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.card a{
+    color: rgb(19, 16, 16);
+    font-weight: bold;
+    padding: 10px;
+    align-items: center;
+    font-size: 25px;
+}
+.emoji{
+    font-size: 30px;
+}
+/*quiz*/
+#Quiz{
+    text-align: center;
+}
+
+#Quiz h2{
+      font-size: 50px;
+}
+
+#quiz{
+text-align: center;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+
+
+}
+
+#quiz1{
+    width: 10%;
+    background-color: rgb(236, 233, 233);
+    border-radius: 20px;
+    border:2px solid rgb(0, 0, 0);
+    padding: 25px;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+#quiz1 a{
+    color: rgb(19, 16, 16);
+    font-weight: bold;
+    padding: 10px;
+    align-items: center;
+}
+/*Rodapé*/
+footer {
+    background-color: rgba(23, 25, 26, 0.7);
+    padding: 20px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+/*Detalhes */
+a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+a:hover {
+    color: rgb(0, 0, 0);
+}
+
+
+
+/* ANIMAÇÃO DE PULSO */
+@keyframes pulse { 
+   0% { 
+background-color: #b90532; 
+  } 
+   100% { 
+background-color: rgb(236, 233, 233); 
+  } 
+} 
+.card { 
+  animation: pulse  3s ; 
+}
