@@ -13,7 +13,7 @@ body {
     background-attachment: fixed;    
 
     font-family: Georgia, 'Times New Roman', Times, serif;
-    color: rgb(0, 0, 0);
+    color: rgb(35, 32, 32);
 }
 
 header {
@@ -45,9 +45,9 @@ section h2 {
 .conteudo {
     width: 80%;
     max-width: 1000px;
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(224, 200, 200);
     border-style: solid;
-    border-color: rgb(255, 255, 255);
+    border-color: rgb(0, 0, 0);
     border-radius: 20px;
     padding: 25px;
     text-align: center;
@@ -68,10 +68,10 @@ section h2 {
 }
 
 .voltar a {
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(173, 137, 137);
     padding: 10px;
     border-radius: 20px;
-    color: rgb(57, 49, 49);
+    color: rgb(0, 0, 0);
     text-decoration: none;
 }
 
