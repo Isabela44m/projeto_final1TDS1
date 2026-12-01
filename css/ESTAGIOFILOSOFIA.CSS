@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+    background-color: #FFF8FC;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #631c1c;
+    color: #FFF8FC;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #FFF8FC;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #6d1717;
+}
+
+.subtitulo {
+    color: #5e1919;
+    font-weight: bold;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+/* TOPO */
+
+#topo {
+    padding: 40px;
+    align-items: center;
+    background-color: #914040;
+}
+
+#topo h1 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    color: #531616;
+    margin-top: 10px;
+}
+
+#topo p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* PERSONAGENS */
+
+.personagens {
+    padding: 40px;
+    background-color: #FFF8FC;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.personagem {
+    background-color: #ffffff;
+    border-radius: 15px;
+    width: 30%;
+}
+
+
+.info-personagem {
+    padding: 25px;
+}
+
+.info-personagem .numero {
+    color: #5e1f1f;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.info-personagem h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    color: #5c1c1c;
+}
+
+.info-personagem p:last-child {
+    line-height: 1.6;
+}
+
+/* IR PARA CURIOSIDADES */
+
+#ir-para-curiosidades {
+    padding: 40px;
+    background-color: #914949;
+    text-align: center;
+}
+
+#ir-para-curiosidades h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: #753636;
+}
+
+#ir-para-curiosidades a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #a34f4f;
+    padding: 14px 22px;
+    border-radius: 5px;
+}
+
+#ir-para-curiosidadesa:hover {
+    background-color: #e8a7a7;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #682828;
+    color: #ffffff;
+    align-items: center;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+body {
+    background-color: rgb(255, 255, 255);
+    background-image: url("../assets/img/estagiofilosofia.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
