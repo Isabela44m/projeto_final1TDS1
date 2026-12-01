@@ -7,10 +7,11 @@ body{
     background-image: url("/assets/img/fundo.png");
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
+    background-size: cover;
 }
 /*Cabeçalho*/
 header{
-    background-color: rgb(53, 6, 2);
+    background-color: #3b1e1e;
     padding: 20px;
     display: flex;
     justify-content: space-between;
