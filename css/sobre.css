@@ -1,0 +1,108 @@
+
+body {
+    background-color: #a91f1f;
+    font-family: Georgia, serif;
+    margin: 0;
+}
+
+header {
+    background-color: #3b1e1e;
+    color: white;
+    padding: 17px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo h2 {
+    font-size: 30px;
+    margin: 0;
+}
+
+#opcoes {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#opcoes a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#opcoes p {
+    margin: 0;
+}
+
+.inicio {
+    background-color: #b52424;
+    text-align: center;
+    padding: 20px;
+}
+
+.inicio h2 {
+    font-size: 40px;
+    margin: 10px;
+}
+
+.inicio p {
+    font-size: 18px;
+}
+
+.equipe {
+    text-align: center;
+    margin: 30px;
+}
+
+.equipe h3 {
+    font-size: 28px;
+}
+
+.integrantes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 30px;
+}
+
+.card {
+    background-color: #eeeeee;
+    width: 215px;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card h4 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 17px;
+}
+
+.missao {
+    background-color: #eeeeee;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 2px solid black;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.missao p {
+    line-height: 1.5;
+}
