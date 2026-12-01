@@ -11,7 +11,7 @@ body {
     color: #222;
 }
 
-/* Cabeçalho */
+
 
 header {
     background-color: #725b83;
@@ -24,7 +24,7 @@ header h1 {
     margin-bottom: 10px;
 }
 
-/* Menu */
+
 
 nav {
     background-color: #493956;
@@ -43,7 +43,7 @@ nav a:hover {
     color: #e9c46a;
 }
 
-/* Conteúdo */
+
 
 main {
     width: 90%;
@@ -62,7 +62,7 @@ main {
     margin-bottom: 12px;
 }
 
-/* Notícias */
+
 
 .noticias {
     display: flex;
@@ -101,7 +101,7 @@ main {
     background-color: #493956;
 }
 
-/* Rodapé */
+
 
 footer {
     background-color: #493956;
@@ -111,16 +111,5 @@ footer {
     margin-top: 40px;
 }
 
-/* Responsividade */
 
-@media (max-width: 800px) {
-    .card {
-        width: calc(50% - 10px);
-    }
-}
 
-@media (max-width: 550px) {
-    .card {
-        width: 100%;
-    }
-}
