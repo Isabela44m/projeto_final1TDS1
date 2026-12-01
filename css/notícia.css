@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+/* Cabeçalho */
+
+header {
+    background-color: #202b3c;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Menu */
+
+nav {
+    background-color: #34465e;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e9c46a;
+}
+
+/* Conteúdo */
+
+main {
+    width: 85%;
+    margin: 40px auto;
+}
+
+.introducao {
+    background-color: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.introducao h2 {
+    margin-bottom: 15px;
+}
+
+.introducao p {
+    line-height: 1.7;
+}
+
+/* Matérias */
+
+.materias h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+}
+
+.portugues, .filosofia {
+    flex: 1;
+    padding: 45px 30px;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+}
+
+.portugues {
+    background-color: #34465e;
+}
+
+.filosofia {
+    background-color: #725b83;
+}
+
+.portugues h3, .filosofia h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.portugues p, .filosofia p {
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.portugues a, .filosofia a {
+    display: inline-block;
+    background-color: white;
+    color: #222;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* Efeito dos links */
+
+.portugues a:hover, .filosofia a:hover {
+    background-color: #e9c46a;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #202b3c;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+}
+
+/* Responsividade */
+
+@media (max-width: 700px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+}
