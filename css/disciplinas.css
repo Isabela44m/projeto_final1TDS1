@@ -5,10 +5,10 @@
 }
 
 body {
-  background-image: url("../assets/img/fundo.png");
+   background-color: rgb(192, 40, 40);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
-    background-size: cover;
+   
 }
 
 /* CABEÇALHO */
@@ -55,7 +55,8 @@ a:hover {
 }
 
 #introducao {
-
+    background-image: url("../assets/img/fundo.png");
+    background-size: cover;
     padding: 50px;
     text-align: center;
     margin-bottom: 10px;
@@ -80,7 +81,7 @@ a:hover {
     padding: 30px;
     text-align: center;
     background-color: rgb(192, 40, 40);
-
+    
 }
 
 #disciplinas h2 {

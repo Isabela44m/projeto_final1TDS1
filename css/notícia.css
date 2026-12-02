@@ -5,10 +5,9 @@
 }
 
 body {
-    background-image: url("../assets/img/fundo.png");
+      background-color: rgb(192, 40, 40);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
-    background-size: cover;
 }
 
 header {
@@ -46,36 +45,32 @@ a:hover {
     font-weight: bold;
 }
 
-
-
-main {
-    width: 85%;
-    margin: 30px auto;
-}
-
-
-.introducao {
-    background-color: white;
-    padding: 35px;
+#introducao-secao{
+   background-image: url("../assets/img/fundo.png");
+     background-size: cover;
+    padding: 50px;
     text-align: center;
-    border-radius: 10px;
-    margin-bottom: 35px;
+    color:white
 }
 
-.introducao h2 {
+#introducao h2 {
     margin-bottom: 15px;
 }
 
-.introducao p {
+#introducao p {
     line-height: 1.5;
 }
 
 
-
-.materias h2 {
+#materias {
+    padding: 20px;
+     background-color: #B5121B;
+}
+#materias h2 {
     text-align: center;
-    color: white;
+    color:black;
     margin-bottom: 25px;
+   
 }
 
 .container {

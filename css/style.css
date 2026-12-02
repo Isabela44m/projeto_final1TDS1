@@ -7,7 +7,7 @@ body{
     background-image: url("/assets/img/fundo.png");
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
-    background-size: cover;
+     background-size: cover
 }
 /*Cabeçalho*/
 header{
@@ -24,7 +24,7 @@ header p{
 #logo{
     display: flex;
     align-items: center;
-    gap:10px;
+   
     justify-content: space-between;
     font-weight: bold;
     color: rgb(255, 255, 255);
@@ -58,8 +58,9 @@ header p{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-weight: bold;
     text-transform: uppercase;
-    font-size: x-small;
+    font-size: small;
     color: rgb(244, 241, 243);
+    
 }
 
 /*Acesso */
@@ -101,7 +102,6 @@ a {
     text-decoration: none;
     color: rgb(255, 255, 255);
     font-weight: bold;
-    font-size: 20px;
 }
 
 a:hover {
