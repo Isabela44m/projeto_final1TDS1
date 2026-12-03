@@ -5,7 +5,7 @@
 }
 
 body {
-  background-image: url("../assets/img/fundo.png");
+   background-color: rgb(192, 40, 40);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
 }
@@ -13,7 +13,7 @@ body {
 /* CABEÇALHO */
 
 header {
-    background-color: rgb(53, 6, 2);
+    background-color:#3b1e1e;
     padding: 20px;
     display: flex;
     justify-content: space-between;
@@ -54,7 +54,8 @@ a:hover {
 }
 
 #introducao {
-
+    background-image: url("../assets/img/fundo.png");
+    background-size: cover;
     padding: 50px;
     text-align: center;
     margin-bottom: 10px;
@@ -73,13 +74,12 @@ a:hover {
     font-size: 18px;
 }
 
-/* DISCIPLINAS */
 
 #disciplinas {
     padding: 30px;
     text-align: center;
     background-color: rgb(192, 40, 40);
-
+    
 }
 
 #disciplinas h2 {
@@ -132,8 +132,7 @@ a:hover {
     background-color: rgba(187, 182, 182, 0.511);
     padding: 10px;
     border-radius: 20px;
-    border-style: solid;
-    border-color: rgba(0, 0, 0, 0.5);
+    border:2px solid rgb(0, 0, 0);
 }
 
 .disciplina a:hover {

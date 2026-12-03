@@ -1,142 +1,131 @@
 * {
+    padding: 0;
+    margin: 0;
     box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    padding: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    color: #5e1919;
-    background-color: #FFF8FC;
+   background-color: rgb(192, 40, 40);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(0, 0, 0);
 }
 
 header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    background-color:#3b1e1e;
     padding: 20px;
-    background-color: #5a2b2b;
-    color: #FFF8FC;
-}
-
-.logo {
-    font-family: Georgia, serif;
-    font-size: 25px;
-    font-weight: bold;
-}
-
-nav {
-    display: flex;
-    gap: 25px;
-}
-
-nav a {
-    color: #FFF8FC;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #833b3b;
-}
-
-/* HERO */
-
-#hero {
-    padding: 40px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 50px;
-    background-color: #F8DDED;
 }
 
-.subtitulo {
-    color: #692323;
-    font-weight: bold;
-    font-size: 15px;
-    letter-spacing: 2px;
-}
-
-#hero h1 {
-    font-family: Georgia, serif;
-    font-size: 80px;
-    color: #6d2020;
-    margin: 10px 0;
-}
-
-#hero p {
-    font-size: 18px;
-    line-height: 1.7;
-}
-
-#hero a {
-    display: inline-block;
-    color: #ffffff;
+a {
     text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+a:hover {
+    color: rgb(0, 0, 0);
+}
+
+#logo {
+    display: flex;
+    align-items: center;
     font-weight: bold;
-    background-color: #5a1313;
-    padding: 14px 22px;
-    border-radius: 5px;
+    color: rgb(255, 255, 255);
 }
 
-#hero a:hover {
-    background-color: #E8A7C8;
+#opcoes {
+    color: rgb(255, 255, 255);
+    display: flex;
+    gap: 10px;
+    font-weight: bold;
 }
 
+
+.letras_pequenas {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: x-small;
+    color: rgb(244, 241, 243);
+}
+
+#introducao {
+    background-image: url("../assets/img/fundo.png");
+    background-size: cover;
+    padding: 50px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#introducao h1 {
+    font-size: 50px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+#introducao p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 10px;
+    color: aliceblue;
+    font-size: 18px;
+}
 
 /* DESTAQUES */
 
 #destaques {
-    padding: 40px;
-}
-
-.foto h3 {
-    font-family: Georgia, serif;
-    font-size: 20px;
-    color: #593675;
-}
-
-.foto p {
-    line-height: 1.6;
-}
-
-/* IR PARA ESTAGIO L.P*/
-
-#ir-para-estagio-portugues {
-    padding: 40px;
-    background-color: #F1DCEB;
+    padding: 30px;
     text-align: center;
 }
 
-#ir-para-estagio-portugues h3 {
-    font-family: Georgia, serif;
-    font-size: 20px;
-    color: #593675;
-}
 
-#ir-para-estagio-portugues a {
-    display: inline-block;
-    color: #ffffff;
-    text-decoration: none;
-    font-weight: bold;
-    background-color: #7B4FA3;
-    padding: 14px 22px;
-    border-radius: 5px;
-}
 
-#ir-para-estagio-portugues a:hover {
-    background-color: #5c1616;
-}
 
-/* FOOTER */
 
-footer {
-    background-color: #352044;
-    color: #ffffff;
-    align-items: center;
-    padding: 20px;
+#motivos {
+    padding: 30px;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
+
+#motivos h2 {
+    font-size: 30px;
+    padding: 20px;
+}
+.motivo{
+     width: 40%;
+    background-color: rgb(231, 220, 220);
+    border-radius: 20px;
+    border-style: solid;
+    border-color: rgb(0, 0, 0);
+    padding: 25px;
+    text-align: center;
+}
+
+.motivo h3 {
+    font-size: 25px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.motivo p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.motivo a {
+    color: rgb(19, 16, 16);
+    font-weight: bold;
+    background-color: rgba(187, 182, 182, 0.511);
+    padding: 10px;
+    border-radius: 20px;
+    border:2px solid rgb(0, 0, 0);
+}
+
+.motivo a:hover {
+    color: rgb(0, 0, 0);
+}
