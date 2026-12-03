@@ -36,6 +36,10 @@ header {
     font-weight: bold;
 }
 
+#opcoes a:hover {
+    opacity: 0.3;
+}
+
 #inicio {
     background-image: url("../assets/img/fundo.png");
     background-size: cover;
@@ -89,6 +93,7 @@ small {
     border: 2px solid black;
     border-radius: 20px;
     text-align: center;
+    opacity: 0.8;
 }
 
 .card img {
@@ -121,6 +126,7 @@ small {
     border-radius: 20px;
     text-align: center;
     align-items: center;
+    opacity: 0.8;
 }
 
 .missao small {
