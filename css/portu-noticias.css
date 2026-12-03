@@ -48,6 +48,16 @@ a:hover {
     font-weight: bold;
 }
 
+#introducao {
+    text-align: center;
+    margin-top: 30px;
+    
+}
+#introducao p {
+    color: rgb(255, 255, 255);
+}
+
+
 #noticias {
    display: flex;
     justify-content: space-between;
