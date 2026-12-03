@@ -5,6 +5,10 @@
 }
 
 body {
+<<<<<<< HEAD
+=======
+
+>>>>>>> e95e7bb94364c1194c7c4927396febd694d3594c
     background-image: url("../assets/img/fundo-filosofia.png");
     background-size: cover;
     background-position: center;
@@ -61,6 +65,7 @@ section h2 {
 .voltar {
     text-align: center;
     margin-top: 30px;
+
 }
 
 .voltar a {

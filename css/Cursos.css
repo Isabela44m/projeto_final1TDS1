@@ -1,24 +1,25 @@
+<<<<<<< HEAD:css/Cursos.css
+
+=======
+>>>>>>> 1303d710442b5bd651840bffb6e877b1530c9575:css/carreiraFilosofia.css
 * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
 
+<<<<<<< HEAD:css/Cursos.css
+=======
 
 
+>>>>>>> 1303d710442b5bd651840bffb6e877b1530c9575:css/carreiraFilosofia.css
 body {
-    background-color: rgb(177, 35, 35);
+    background-color: rgb(158, 46, 46);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
 }
 
-
-
-
 /* CABEÇALHO */
-
-
-
 
 header {
     background-color: rgba(23, 25, 26, 0.7);
@@ -28,48 +29,32 @@ header {
     align-items: center;
 }
 
-
-
-
 a {
     text-decoration: none;
     color: rgb(255, 255, 255);
 }
 
-
-
-
 a:hover {
     color: rgb(0, 0, 0);
 }
 
-
-
-
 #logo {
     display: flex;
     align-items: center;
+    justify-content: space-between;
     font-weight: bold;
     color: rgb(255, 255, 255);
 }
-
-
-
 
 #opcoes {
-    color: rgb(255, 255, 255);
     display: flex;
+    color: rgb(255, 255, 255);
     gap: 10px;
     font-weight: bold;
+    align-items: center;
 }
 
-
-
-
 /* INTRODUÇÃO */
-
-
-
 
 .letras_pequenas {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -79,18 +64,12 @@ a:hover {
     color: rgb(244, 241, 243);
 }
 
-
-
-
 #introducao {
-    background-color: rgba(128, 27, 27, 0.7);
+    background-color: rgba(192, 40, 40, 0.7);
     padding: 50px;
     text-align: center;
     margin-bottom: 10px;
 }
-
-
-
 
 #introducao h1 {
     font-size: 50px;
@@ -98,79 +77,36 @@ a:hover {
     margin-bottom: 20px;
 }
 
-
-
-
 #introducao p {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin-bottom: 10px;
 }
 
+/* CURSOS */
 
-
-
-/* SEÇÕES */
-
-
-
-
-#importancia,
-#senai,
-#conteudos {
+#cursos {
     padding: 30px;
     text-align: center;
 }
 
-
-
-
-#importancia h2,
-#senai h2,
-#conteudos h2 {
+#cursos h2 {
     font-size: 30px;
     margin-bottom: 20px;
 }
 
+/* LISTA DE CURSOS */
 
-
-
-#importancia article p,
-#senai article p,
-#conteudos article p {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.5;
-}
-
-
-
-
-/* LISTA DE CARREIRAS */
-
-
-
-
-#lista-importancia,
-#lista-senai,
-#lista-conteudos {
+#lista-cursos {
     display: flex;
     justify-content: center;
-    flex-wrap: wrap;
     gap: 30px;
     margin-top: 30px;
     margin-bottom: 30px;
 }
 
-
-
-
-/* CARDS */
-
-
-
-
-.carreira {
-    width: 40%;
-    background-color: rgb(231, 220, 220);
+.curso {
+    width: 30%;
+    background-color: rgb(236, 233, 233);
     border-radius: 20px;
     border-style: solid;
     border-color: rgb(0, 0, 0);
@@ -178,89 +114,59 @@ a:hover {
     text-align: center;
 }
 
+/* IMAGENS DOS CURSOS */
 
-
-
-.emoji {
-    font-size: 60px;
+.curso img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid black;
 }
 
-
-
-
-.carreira h3 {
+.curso h3 {
     font-size: 25px;
-    margin-top: 10px;
+    margin-top: 20px;
     margin-bottom: 15px;
 }
 
-
-
-
-.carreira p {
+.curso p {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin-bottom: 20px;
     line-height: 1.5;
 }
 
+/* RESPONSIVIDADE */
 
+@media (max-width: 850px) {
 
+    #lista-cursos {
+        flex-direction: column;
+        align-items: center;
+    }
 
-/* LINKS DOS CARDS */
+    .curso {
+        width: 90%;
+    }
 
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
 
+    #opcoes {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
 
-
-.carreira a {
-    color: rgb(19, 16, 16);
-    font-weight: bold;
-    background-color: rgba(187, 182, 182, 0.511);
-    padding: 10px;
-    border-radius: 20px;
-    border-style: solid;
-    border-color: rgba(0, 0, 0, 0.5);
+    #introducao h1 {
+        font-size: 35px;
+    }
 }
-
-
-
-
-.carreira a:hover {
-    color: rgb(0, 0, 0);
-}
-
-
-
-
-/* CONCLUSÃO */
-
-
-
-
-#conclusao {
-    background-color: rgba(128, 27, 27, 0.7);
-    padding: 50px;
-    text-align: center;
-    margin-top: 10px;
-}
-
-
-
-
-#conclusao h2 {
-    font-size: 30px;
-    margin-top: 10px;
-    margin-bottom: 20px;
-}
-
-
-
-
-#conclusao p {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.5;
-    margin-bottom: 10px;
-}
-
-
-
-
+body {
+    background-color: rgb(158, 46, 46);
+    background-image: url("../assets/img/fundo-filosofia.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;  

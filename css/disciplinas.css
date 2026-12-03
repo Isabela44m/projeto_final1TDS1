@@ -5,7 +5,7 @@
 }
 
 body {
-   background-color: rgb(192, 40, 40);
+    background-color: rgb(192, 40, 40);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
 }
@@ -13,7 +13,7 @@ body {
 /* CABEÇALHO */
 
 header {
-    background-color:#3b1e1e;
+    background-color: #3b1e1e;
     padding: 20px;
     display: flex;
     justify-content: space-between;
@@ -23,6 +23,7 @@ header {
 a {
     text-decoration: none;
     color: rgb(255, 255, 255);
+    transition: 0.3s;
 }
 
 a:hover {
@@ -74,12 +75,12 @@ a:hover {
     font-size: 18px;
 }
 
+/* DISCIPLINAS */
 
 #disciplinas {
     padding: 30px;
     text-align: center;
     background-color: rgb(192, 40, 40);
-    
 }
 
 #disciplinas h2 {
@@ -96,7 +97,6 @@ a:hover {
     margin-top: 30px;
     margin-bottom: 30px;
     background-color: rgb(192, 40, 40);
-
 }
 
 .disciplina {
@@ -107,7 +107,11 @@ a:hover {
     border-color: rgb(0, 0, 0);
     padding: 25px;
     text-align: center;
+    transition: 0.3s;
+}
 
+.disciplina:hover {
+    transform: scale(1.03);
 }
 
 .emoji {
@@ -132,9 +136,11 @@ a:hover {
     background-color: rgba(187, 182, 182, 0.511);
     padding: 10px;
     border-radius: 20px;
-    border:2px solid rgb(0, 0, 0);
+    border: 2px solid rgb(0, 0, 0);
+    transition: 0.3s;
 }
 
 .disciplina a:hover {
-    color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    background-color: #3b1e1e;
 }
