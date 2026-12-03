@@ -1,5 +1,4 @@
 
-
 * {
     box-sizing: border-box;
     margin: 0;
@@ -7,24 +6,21 @@
 }
 
 body {
-     background-color: rgb(192, 40, 40);
+    background-color: rgb(192, 40, 40);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
-
 }
 
 header {
-    background-color:#3b1e1e;
+    background-color: #3b1e1e;
     padding: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-
 #logo h2 {
     font-size: 30px;
-    
 }
 
 #opcoes {
@@ -40,14 +36,12 @@ header {
     font-weight: bold;
 }
 
-
 #inicio {
-   background-image: url("../assets/img/fundo.png");
-     background-size: cover;
+    background-image: url("../assets/img/fundo.png");
+    background-size: cover;
     padding: 50px;
     text-align: center;
     margin-bottom: 10px;
-  
 }
 
 #inicio h2 {
@@ -61,7 +55,8 @@ header {
     color: white;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
-small{
+
+small {
     color: white;
     font-size: 18px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -69,11 +64,9 @@ small{
     text-transform: uppercase;
 }
 
-
 #equipe {
     text-align: center;
     padding: 30px;
-
 }
 
 #equipe h3 {
@@ -81,20 +74,18 @@ small{
 }
 
 #integrantes {
-   
     display: flex;
     justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
+    flex-wrap: nowrap;
+    gap: 15px;
     padding: 20px;
-    
 }
 
 .card {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: #eeeeee;
-    width: 13%;
-    padding: 20px;
+    width: 14%;
+    padding: 20px 10px;
     border: 2px solid black;
     border-radius: 20px;
     text-align: center;
@@ -117,13 +108,13 @@ small{
 }
 
 #missao-box {
-    
     display: flex;
     justify-content: center;
     padding: 30px;
 }
+
 .missao {
-   background-color: #eeeeee;
+    background-color: #eeeeee;
     width: 100%;
     padding: 30px;
     border: 2px solid black;
@@ -131,9 +122,11 @@ small{
     text-align: center;
     align-items: center;
 }
-.missao small{
+
+.missao small {
     color: black;
 }
+
 .missao p {
     line-height: 1.5;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
