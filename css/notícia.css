@@ -1,150 +1,187 @@
-
 * {
-    margin: 0;
     padding: 0;
+    margin: 0;
     box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
-    color: #222;
+      background-color: rgb(192, 40, 40);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(0, 0, 0);
 }
-
-/* Cabeçalho */
 
 header {
-    background-color: #202b3c;
-    color: white;
-    text-align: center;
-    padding: 40px;
+    background-color: #3b1e1e;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-header h1 {
-    font-size: 32px;
+
+a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+
+a:hover {
+    color: rgb(0, 0, 0);
+}
+
+
+#logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
+
+
+#opcoes {
+    color: rgb(255, 255, 255);
+    display: flex;
+    gap: 10px;
+    font-weight: bold;
+}
+#introducao {
+    background-image: url("../assets/img/fundo.png");
+    background-size: cover;
+    padding: 50px;
+    text-align: center;
     margin-bottom: 10px;
 }
 
-/* Menu */
-
-nav {
-    background-color: #34465e;
-    padding: 18px;
-    text-align: center;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 20px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #e9c46a;
-}
-
-/* Conteúdo */
-
-main {
-    width: 85%;
-    margin: 40px auto;
-}
-
-.introducao {
-    background-color: white;
-    padding: 40px;
-    text-align: center;
-    border-radius: 10px;
-    margin-bottom: 40px;
-}
-
-.introducao h2 {
-    margin-bottom: 15px;
-}
-
-.introducao p {
-    line-height: 1.7;
-}
-
-/* Matérias */
-
-.materias h2 {
-    text-align: center;
-    margin-bottom: 30px;
-}
-
-.container {
-    display: flex;
-    gap: 30px;
-}
-
-.portugues, .filosofia {
-    flex: 1;
-    padding: 45px 30px;
-    border-radius: 12px;
-    text-align: center;
-    color: white;
-}
-
-.portugues {
-    background-color: #34465e;
-}
-
-.filosofia {
-    background-color: #725b83;
-}
-
-.portugues h3, .filosofia h3 {
-    font-size: 25px;
+#introducao h1 {
+    font-size: 50px;
+    margin-top: 10px;
     margin-bottom: 20px;
 }
 
-.portugues p, .filosofia p {
-    line-height: 1.6;
+#introducao p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 10px;
+    color: aliceblue;
+    font-size: 18px;
+}
+
+
+#lista-disciplinas {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
     margin-bottom: 30px;
+    background-color: rgb(192, 40, 40);
+
 }
 
-.portugues a, .filosofia a {
-    display: inline-block;
-    background-color: white;
-    color: #222;
-    text-decoration: none;
-    padding: 12px 22px;
-    border-radius: 6px;
+.letras_pequenas {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-weight: bold;
+    text-transform: uppercase;
+    font-size: x-small;
+    color: rgb(244, 241, 243);
 }
 
-/* Efeito dos links */
 
-.portugues a:hover, .filosofia a:hover {
-    background-color: #e9c46a;
-}
 
-/* Rodapé */
 
-footer {
-    background-color: #202b3c;
-    color: white;
+
+#materias {
+    padding: 30px;
     text-align: center;
-    padding: 22px;
-    margin-top: 50px;
+    background-color: rgb(192, 40, 40);
 }
 
-/* Responsividade */
-
-@media (max-width: 700px) {
-
-    .container {
-        flex-direction: column;
-    }
-
-    main {
-        width: 92%;
-    }
-
-    nav a {
-        margin: 8px;
-    }
-
+#materias h2 {
+  font-size: 30px;
+    margin-bottom: 20px;
+   
 }
+
+#container {
+   display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background-color: rgb(192, 40, 40);
+}
+
+.portugues{
+   width: 40%;
+    background-color: rgb(231, 220, 220);
+    border-radius: 20px;
+    border:2px solid rgb(0, 0, 0);
+    padding: 25px;
+    text-align: center;  
+}
+ .filosofia {
+     width: 40%;
+    background-color: rgb(231, 220, 220);
+    border-radius: 20px;
+    border:2px solid rgb(0, 0, 0);
+    padding: 25px;
+    text-align: center;
+}
+.emoji {
+    font-size: 60px;
+}
+
+
+
+.portugues h3{
+ font-size: 25px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+.filosofia h3 {
+     font-size: 25px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+.portugues p{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+ .filosofia p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+
+
+.portugues a {
+  color: rgb(19, 16, 16);
+    font-weight: bold;
+    background-color: rgba(187, 182, 182, 0.511);
+    padding: 10px;
+    border-radius: 20px;
+    border:2px solid rgb(0, 0, 0);
+} 
+
+.filosofia a {
+     color: rgb(19, 16, 16);
+    font-weight: bold;
+    background-color: rgba(187, 182, 182, 0.511);
+    padding: 10px;
+    border-radius: 20px;
+    border:2px solid rgb(0, 0, 0);
+}
+
+.portugues a:hover{
+   color: rgb(0, 0, 0); 
+}
+
+
+.filosofia a:hover {
+    color: rgb(0, 0, 0);
+}
+
+
+
+
+
