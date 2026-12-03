@@ -106,7 +106,7 @@ a:hover {
     border-radius: 20px;
     border-style: solid;
     border-color: rgb(0, 0, 0);
-    padding: 25px;
+    padding: 23px;
     text-align: center;
 
 }
@@ -139,4 +139,5 @@ a:hover {
 
 .dicas a:hover {
   color: rgb(152, 146, 146);
+  
 }

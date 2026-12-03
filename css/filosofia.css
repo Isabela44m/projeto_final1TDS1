@@ -5,13 +5,10 @@
 }
 
 body {
-    background-color: rgb(158, 46, 46);
+  
     background-image: url("../assets/img/fundo-filosofia.png");
     background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;    
-
+    background-position: center;  
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: rgb(35, 32, 32);
 }

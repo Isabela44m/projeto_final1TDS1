@@ -1,0 +1,113 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+   background-color: rgb(192, 40, 40);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(0, 0, 0);
+}
+
+
+
+header {
+    background-color:#3b1e1e;
+    padding: 20px;
+    text-align: center;
+    color:white
+}
+
+a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+a:hover {
+    color: rgb(0, 0, 0);
+}
+
+#logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
+
+#opcoes {
+    color: rgb(255, 255, 255);
+    display: flex;
+    gap: 10px;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+#lista-dicas {
+    padding: 30px;
+    display: flex;
+    justify-content:space-between;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background-color: rgb(192, 40, 40);
+
+}
+
+.dicas {
+    width: 100%;
+    background-color: rgb(231, 220, 220);
+    border-radius: 20px;
+    border:2px solid rgb(0, 0, 0);
+    padding: 2px;
+    text-align: center;
+}
+
+
+.dicas h3 {
+    font-size: 25px;
+    margin-top: 20px;
+    padding: 15px;
+}
+
+.dicas p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+
+.dicas a {
+    color: rgb(19, 16, 16);
+    font-weight: bold;
+    background-color: rgba(187, 182, 182, 0.511);
+    padding: 10px;
+    border-radius: 20px;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.5);
+}
+
+.dicas a:hover {
+  color: rgb(152, 146, 146);
+}
+#voltar {
+    text-align: center;
+    margin-top: 20px;
+    padding: 40px;
+}
+
+#voltar a {
+    color: rgb(19, 16, 16);
+    font-weight: bold;
+    background-color: rgba(187, 182, 182, 0.511);
+    padding: 10px;
+    border-radius: 20px;
+   border:2px solid rgb(0, 0, 0);
+}
