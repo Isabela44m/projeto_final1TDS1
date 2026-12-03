@@ -1,36 +1,39 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-body{
+
+body {
     background-image: url("/assets/img/fundo.png");
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
-     background-size: cover
+    background-size: cover
 }
+
 /*Cabeçalho*/
-header{
+header {
     background-color: #3b1e1e;
     padding: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-header p{
-    color:rgb(255, 255, 255);
+
+header p {
+    color: rgb(255, 255, 255);
 }
 
-#logo{
+#logo {
     display: flex;
     align-items: center;
-   
+
     justify-content: space-between;
     font-weight: bold;
     color: rgb(255, 255, 255);
 }
 
-#guias{
+#guias {
     align-items: center;
     display: flex;
     gap: 10px;
@@ -48,48 +51,57 @@ header p{
 
 /*Acesso Rápido*/
 
-#acessorapido{
+#acessorapido {
     padding: 20px;
     text-align: center;
     font-size: 30px;
 
 }
+
 .letras_pequenas {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-weight: bold;
     text-transform: uppercase;
     font-size: small;
     color: rgb(244, 241, 243);
-    
+
 }
 
-/*Acesso */
-#acesso{
+ /*Acesso */
+#acesso {
     padding: 20px;
     display: flex;
     justify-content: center;
     flex-direction: row;
     gap: 20px;
     flex-wrap: wrap;
+    transition: 0.3s;
 }
-.card{
+
+.card {
     width: 15%;
     background-color: rgb(236, 233, 233);
     border-radius: 20px;
-    border:2px solid rgb(0, 0, 0);
+    border: 2px solid rgb(0, 0, 0);
     padding: 25px;
     text-align: center;
     align-items: center;
     display: flex;
     flex-direction: column;
+    transition: 0.3s;
 }
 
-.card a{
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card a {
     color: rgb(19, 16, 16);
     font-weight: bold;
     padding: 10px;
     align-items: center;
 }
+
 /*Rodapé*/
 footer {
     background-color: rgba(23, 25, 26, 0.7);
@@ -97,6 +109,7 @@ footer {
     text-align: center;
     color: rgb(255, 255, 255);
 }
+
 /*Detalhes */
 a {
     text-decoration: none;
@@ -114,13 +127,15 @@ a:hover {
 
 /* ANIMAÇÃO DE PULSO */
 @keyframes pulse {
-   0% {
-background-color: #b90532;
-  }
-   100% {
-background-color: rgb(236, 233, 233);
-  }
+    0% {
+        background-color: #b90532;
+    }
+
+    100% {
+        background-color: rgb(236, 233, 233);
+    }
 }
+
 .card {
-  animation: pulse  3s ;
+    animation: pulse 3s;
 }

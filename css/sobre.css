@@ -1,15 +1,16 @@
-
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
+
 body {
     background-color: rgb(192, 40, 40);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
 }
+
 
 header {
     background-color: #3b1e1e;
@@ -19,9 +20,11 @@ header {
     align-items: center;
 }
 
+
 #logo h2 {
     font-size: 30px;
 }
+
 
 #opcoes {
     display: flex;
@@ -30,15 +33,18 @@ header {
     color: white;
 }
 
+
 #opcoes a {
     color: white;
     text-decoration: none;
     font-weight: bold;
 }
 
+
 #opcoes a:hover {
     opacity: 0.3;
 }
+
 
 #inicio {
     background-image: url("../assets/img/fundo.png");
@@ -48,17 +54,20 @@ header {
     margin-bottom: 10px;
 }
 
+
 #inicio h2 {
     font-size: 50px;
     margin-bottom: 10px;
     margin-top: 10px;
 }
 
+
 #inicio p {
     font-size: 18px;
     color: white;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
 
 small {
     color: white;
@@ -68,14 +77,17 @@ small {
     text-transform: uppercase;
 }
 
+
 #equipe {
     text-align: center;
     padding: 30px;
 }
 
+
 #equipe h3 {
     font-size: 28px;
 }
+
 
 #integrantes {
     display: flex;
@@ -84,6 +96,7 @@ small {
     gap: 15px;
     padding: 20px;
 }
+
 
 .card {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -96,6 +109,7 @@ small {
     opacity: 0.8;
 }
 
+
 .card img {
     width: 90px;
     height: 90px;
@@ -103,20 +117,24 @@ small {
     object-fit: cover;
 }
 
+
 .card h4 {
     font-size: 23px;
     margin-bottom: 5px;
 }
 
+
 .card p {
     font-size: 17px;
 }
+
 
 #missao-box {
     display: flex;
     justify-content: center;
     padding: 30px;
 }
+
 
 .missao {
     background-color: #eeeeee;
@@ -129,9 +147,11 @@ small {
     opacity: 0.8;
 }
 
+
 .missao small {
     color: black;
 }
+
 
 .missao p {
     line-height: 1.5;
