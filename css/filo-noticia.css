@@ -29,7 +29,7 @@ a {
 
 
 a:hover {
-    color: rgb(0, 0, 0);
+  color: rgb(152, 146, 146);
 }
 
 
@@ -98,7 +98,8 @@ a:hover {
 }
 
 .card a:hover {
-    color: rgb(0, 0, 0)
+     color: rgb(255, 255, 255);
+    background-color: #3b1e1e;
 }
 
 

@@ -6,9 +6,11 @@
 }
 
 body {
-   background-color: rgb(192, 40, 40);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
+     background-image: url("../assets/img/fundo-principal.png");
+    background-size: cover;
+    background-position: center;
 }
 
 
@@ -55,8 +57,7 @@ a:hover {
     flex-direction: column;
     gap: 30px;
     margin-top: 30px;
-    background-color: rgb(192, 40, 40);
-
+    
 }
 
 .dicas {
@@ -117,10 +118,12 @@ article {
 
 #voltar a {
     color: rgb(19, 16, 16);
-    font-weight: bold;
     background-color: rgba(187, 182, 182, 0.511);
     padding: 10px;
     border-radius: 20px;
-    border:2px solid rgb(0, 0, 0);
     
+}
+#voltar a:hover {
+   color: rgb(255, 255, 255);
+    background-color: #3b1e1e;
 }

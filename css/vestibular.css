@@ -6,15 +6,18 @@
 }
 
 body {
-   background-color: rgb(192, 40, 40);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
+     background-image: url("../assets/img/fundo-portugues.png");
+    background-size: cover;
+    background-position: center;
+
 }
 
 
 
 header {
-    background-color:#3b1e1e;
+    background-color: rgba(18, 17, 18, 0.7);
     padding: 20px;
     text-align: center;
     color:white
@@ -57,7 +60,7 @@ a:hover {
     gap: 30px;
     margin-top: 30px;
     margin-bottom: 30px;
-    background-color: rgb(192, 40, 40);
+  
 
 }
 
@@ -105,9 +108,11 @@ a:hover {
 
 #voltar a {
     color: rgb(19, 16, 16);
-    font-weight: bold;
     background-color: rgba(187, 182, 182, 0.511);
     padding: 10px;
     border-radius: 20px;
-   border:2px solid rgb(0, 0, 0);
+}
+#voltar a:hover {
+  color: rgb(255, 255, 255);
+    background-color: #3b1e1e;
 }
