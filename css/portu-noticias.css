@@ -77,6 +77,11 @@ a:hover {
     border-color: rgb(0, 0, 0);
     padding: 25px;
     text-align: center;
+     transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
 }
 
 .card h3 {

@@ -105,6 +105,7 @@ a:hover {
     margin-top: 30px;
     margin-bottom: 30px;
     background-color: rgb(192, 40, 40);
+    padding: 30px;
 }
 
 .portugues{
@@ -113,7 +114,8 @@ a:hover {
     border-radius: 20px;
     border:2px solid rgb(0, 0, 0);
     padding: 25px;
-    text-align: center;  
+    text-align: center; 
+    transition: 0.3s; 
 }
  .filosofia {
      width: 40%;
@@ -122,7 +124,17 @@ a:hover {
     border:2px solid rgb(0, 0, 0);
     padding: 25px;
     text-align: center;
+    transition: 0.3s;
+    
 }
+.filosofia:hover {
+    transform: scale(1.03);
+}
+
+.portugues:hover {
+    transform: scale(1.03);
+}
+
 .emoji {
     font-size: 60px;
 }
@@ -168,6 +180,7 @@ a:hover {
     padding: 10px;
     border-radius: 20px;
     border:2px solid rgb(0, 0, 0);
+
 }
 
 .portugues a:hover{
@@ -184,3 +197,10 @@ a:hover {
 
 
 
+
+footer {
+    background-color: rgba(23, 25, 26, 0.7);
+    padding: 20px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}

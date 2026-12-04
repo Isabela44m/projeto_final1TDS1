@@ -99,6 +99,7 @@ a:hover {
     margin-top: 30px;
     margin-bottom: 30px;
     background-color: rgb(192, 40, 40);
+    flex-wrap: wrap;
 }
 
 .disciplina {
@@ -145,4 +146,11 @@ a:hover {
 .disciplina a:hover {
     color: rgb(255, 255, 255);
     background-color: #3b1e1e;
+}
+
+footer {
+    background-color: rgba(23, 25, 26, 0.7);
+    padding: 20px;
+    text-align: center;
+    color: rgb(255, 255, 255);
 }

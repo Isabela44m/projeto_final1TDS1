@@ -129,3 +129,9 @@ a:hover {
 .motivo a:hover {
     color: rgb(0, 0, 0);
 }
+footer {
+    background-color: rgba(23, 25, 26, 0.7);
+    padding: 20px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}

@@ -99,7 +99,7 @@ a:hover {
     justify-content: center;
     gap: 30px;
     margin-top: 30px;
-    margin-bottom: 30px;
+    margin-bottom: 60px;
 }
 
 .carreira {
@@ -110,6 +110,11 @@ a:hover {
     border-color: rgb(0, 0, 0);
     padding: 25px;
     text-align: center;
+     transition: 0.3s;
+
+}
+.carreira:hover {
+    transform: scale(1.05);
 }
 
 .emoji {
@@ -142,4 +147,10 @@ a:hover {
     color: rgb(255, 255, 255);
     background-color: #3b1e1e;
 
+}
+footer {
+    background-color: rgba(23, 25, 26, 0.7);
+    padding: 20px;
+    text-align: center;
+    color: rgb(255, 255, 255);
 }

@@ -73,7 +73,7 @@ header p {
 /*Acesso*/
 #acesso{
 text-align: center;
-padding: 20px;
+padding: 50px;
  background-color: rgb(192, 40, 40);
 
 }
@@ -88,15 +88,18 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 #acessovideos{
-    padding: 20px;
+    padding: 30px;
     display: flex;
     justify-content: center;
     flex-direction: row;
     gap: 20px;
     flex-wrap: wrap;
+     margin-bottom: 30px;
+
 }
 .card{
-    width:45%;
+    width:40%;
+    height: 200px;
     background-color: rgb(236, 233, 233);
     border-radius: 20px;
     border:2px solid rgb(0, 0, 0);
@@ -105,6 +108,11 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     align-items: center;
     display: flex;
     flex-direction: column;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
 }
 
 .card a{
@@ -116,6 +124,7 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 .emoji{
     font-size: 30px;
+    margin-top: 30px;
 }
 /*quiz*/
 #Quiz{
@@ -145,6 +154,7 @@ text-align: center;
     align-items: center;
     display: flex;
     flex-direction: column;
+    
 }
 
 #quiz1 a{
@@ -153,14 +163,7 @@ text-align: center;
     padding: 10px;
     align-items: center;
 }
-/*Rodapé*/
-footer {
-    background-color: rgba(23, 25, 26, 0.7);
-    padding: 20px;
-    text-align: center;
-    color: rgb(255, 255, 255);
-}
-/*Detalhes */
+
 a {
     text-decoration: none;
     color: rgb(255, 255, 255);
@@ -173,15 +176,9 @@ a:hover {
 
 
 
-/* ANIMAÇÃO DE PULSO */
-@keyframes pulse {
-   0% {
-background-color: #b90532;
-  }
-   100% {
-background-color: rgb(236, 233, 233);
-  }
-}
-.card {
-  animation: pulse  3s ;
+footer {
+    background-color: rgba(23, 25, 26, 0.7);
+    padding: 20px;
+    text-align: center;
+    color: rgb(255, 255, 255);
 }
