@@ -4,20 +4,19 @@
     box-sizing: border-box;
 }
 body{
-    background-color:rgb(158, 46, 46);
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color: rgb(0, 0, 0);
+        background-image: url("../assets/img/video.png");
+    background-size: cover;
+   
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(35, 32, 32);
 }
+
 /*Cabeçalho*/
 header{
-    background-color: rgba(23, 25, 26, 0.7);
-    padding: 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-header p{
-    color:rgb(255, 255, 255);
+    background-color:rgba(18, 17, 18, 0.7);
+     padding: 20px;
+    text-align: center;
+    color: white;
 }
 
 #logo{
@@ -35,21 +34,15 @@ header p{
     gap: 10px;
 }
 
-/*Banner*/
-
-#banner img {
-    width: 100%;
-    height: 500px;
-    object-fit: cover;
-}
-
 
 
 /*Acesso Rápido*/
 
 #acessorapido{
-    padding: 20px;
+    background-color: rgba(192, 40, 40, 0.7);
+    padding: 50px;
     text-align: center;
+    margin-bottom: 10px;
     
 }
 #acessorapido h2{

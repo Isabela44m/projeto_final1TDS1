@@ -49,8 +49,9 @@ a:hover {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-weight: bold;
     text-transform: uppercase;
-    font-size: x-small;
+    font-size: small;
     color: rgb(244, 241, 243);
+
 }
 
 #introducao {
@@ -71,7 +72,7 @@ a:hover {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin-bottom: 10px;
     color: aliceblue;
-    font-size: 18px;
+
 }
 
 /* DISCIPLINAS */

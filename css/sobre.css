@@ -71,7 +71,6 @@ header {
 
 small {
     color: white;
-    font-size: 18px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-weight: bold;
     text-transform: uppercase;
@@ -133,8 +132,14 @@ small {
     display: flex;
     justify-content: center;
     padding: 30px;
+    line-height: 1.5;
 }
-
+#missap-box h3 {
+    font-size: 30px;
+}
+#missao-box p {
+    margin-top: 10px;
+}
 
 .missao {
     background-color: #eeeeee;
@@ -144,7 +149,7 @@ small {
     border-radius: 20px;
     text-align: center;
     align-items: center;
-    opacity: 0.8;
+    opacity: 0.9;
 }
 
 

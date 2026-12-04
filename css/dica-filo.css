@@ -16,7 +16,7 @@ body {
 
 
 header {
-    background-color:#3b1e1e;
+    background-color: rgba(18, 17, 18, 0.7);
     padding: 20px;
     text-align: center;
     color:white
@@ -44,10 +44,6 @@ a:hover {
     gap: 10px;
     font-weight: bold;
 }
-
-
-
-
 
 
 #lista-dicas {
