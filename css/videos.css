@@ -60,7 +60,7 @@ header{
     flex-wrap: wrap;
 }
 .card{
-    width: 10%;
+    width: 30%;
     background-color: rgb(236, 233, 233);
     border-radius: 20px;
     border:2px solid rgb(0, 0, 0);
@@ -77,14 +77,27 @@ header{
     padding: 10px;
     align-items: center;
 }
-/*Rodapé*/
-footer {
-    background-color: rgba(23, 25, 26, 0.7);
-    padding: 20px;
+
+#voltar {
     text-align: center;
-    color: rgb(255, 255, 255);
+    margin-top: 30px;
+    padding: 20px;
+
 }
-/*Detalhes */
+
+#voltar a {
+    background-color:  rgb(173, 137, 137);
+    padding: 10px;
+    border-radius: 20px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+#voltar a:hover {
+    color: rgb(255, 255, 255);
+    background-color: #3b1e1e;
+}
+
+
 a {
     text-decoration: none;
     color: rgb(255, 255, 255);
