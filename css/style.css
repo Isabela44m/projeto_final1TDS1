@@ -5,7 +5,7 @@
 }
 
 body {
-    background-image: url("/assets/img/fundo.png");
+    background-image: url("../assets/img/fundo.png");
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(0, 0, 0);
     background-size: cover
