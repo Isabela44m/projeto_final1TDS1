@@ -11,7 +11,7 @@ body {
     background-size: cover
 }
 
-/*Cabeçalho*/
+
 header {
     background-color: #3b1e1e;
     padding: 20px;
@@ -27,7 +27,6 @@ header p {
 #logo {
     display: flex;
     align-items: center;
-
     justify-content: space-between;
     font-weight: bold;
     color: rgb(255, 255, 255);
@@ -39,7 +38,6 @@ header p {
     gap: 10px;
 }
 
-/*Banner*/
 
 #banner img {
     width: 100%;
@@ -49,7 +47,6 @@ header p {
 
 
 
-/*Acesso Rápido*/
 
 #acessorapido {
     padding: 20px;
@@ -67,7 +64,7 @@ header p {
 
 }
 
- /*Acesso */
+
 #acesso {
     padding: 20px;
     display: flex;
@@ -102,7 +99,7 @@ header p {
     align-items: center;
 }
 
-/*Rodapé*/
+
 footer {
     background-color: rgba(23, 25, 26, 0.7);
     padding: 20px;
@@ -110,7 +107,7 @@ footer {
     color: rgb(255, 255, 255);
 }
 
-/*Detalhes */
+
 a {
     text-decoration: none;
     color: rgb(255, 255, 255);

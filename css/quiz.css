@@ -1,0 +1,120 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+
+body {
+    background-color: rgb(192, 40, 40);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(0, 0, 0);
+}
+header {
+    background-color: #3b1e1e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+#quiz-area {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+#quiz {
+    background-color: white;
+    width: 500px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 2px solid rgb(4, 0, 0);
+}
+
+#materia {
+    color: #8b3030;
+}
+h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h3{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#pergunta {
+    margin-bottom: 20px;
+}
+
+#alternativas {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#alternativas button {
+    padding: 12px;
+    background-color: #f2eaea;
+    color: #000000;
+    border: 2px solid #010101;
+    border-radius: 10px;
+
+    
+
+}
+
+#alternativas button:hover {
+    background-color: #a33131;
+}
+
+
+
+#proximo {
+    margin-top: 20px;
+    padding: 12px ;
+    background-color: #3b1e1e;
+    color: white;
+    border:0;
+    border-radius: 10px;
+    font-weight: bold;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#resultado {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+
+#alternativas button.correta {
+    background-color: #00fd65e1;
+    border: 2px solid #001007e1;
+    color: #000000;
+}
+
+#alternativas button.errada {
+    background-color: #ff0000;
+    border: 2px solid rgb(0, 0, 0);
+    color: #300000;
+}
+
+#voltar {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+
+}
+
+#voltar a {
+    background-color: rgb(173, 137, 137);
+    padding: 10px;
+    border-radius: 20px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+#voltar a:hover {
+    color: rgb(255, 255, 255);
+    background-color: #3b1e1e;
+}
