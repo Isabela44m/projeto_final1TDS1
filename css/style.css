@@ -120,6 +120,9 @@ a:hover {
 
 
 
+.card {
+    animation: pulse 3s;
+}
 
 
 @keyframes pulse {
@@ -132,9 +135,6 @@ a:hover {
     }
 }
 
-.card {
-    animation: pulse 3s;
-}
 
 
 .card {
