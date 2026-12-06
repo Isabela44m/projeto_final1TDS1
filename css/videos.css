@@ -6,7 +6,7 @@
 body{
         background-image: url("../assets/img/video.png");
     background-size: cover;
-   
+   background-position: center;
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: rgb(35, 32, 32);
 }
