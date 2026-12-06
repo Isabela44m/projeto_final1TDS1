@@ -122,7 +122,6 @@ a:hover {
 
 
 
-/* ANIMAÇÃO DE PULSO */
 @keyframes pulse {
     0% {
         background-color: #b90532;
@@ -135,4 +134,9 @@ a:hover {
 
 .card {
     animation: pulse 3s;
+}
+
+
+.card {
+    background: linear-gradient(to right,rgb(245, 245, 245), rgb(170, 169, 169));
 }
